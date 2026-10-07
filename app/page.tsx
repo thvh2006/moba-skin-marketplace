@@ -41,8 +41,8 @@ export default function HomePage() {
       </section>
 
       <section className="notice">
-        This screen is intentionally functional-only. Final UI/UX begins after contracts,
-        Kat APIs and Văn evidence output are integrated.
+        This product surface visualises the governed marketplace baseline. Contract state,
+        off-chain verification evidence and game-access delivery remain explicitly separated.
       </section>
     </main>
   );
