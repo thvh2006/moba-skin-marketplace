@@ -1,0 +1,3 @@
+import { RoleWorkspace } from "@/components/product/RoleWorkspace";
+import { DesignQueue } from "@/components/product/DesignQueue";
+export default function Page() { return <RoleWorkspace eyebrow="PUBLISHER WORKSPACE" title="Publisher Console" description="Approve concept eligibility, record commercial terms and open the primary market after every gate passes." requiredRoles={["PUBLISHER"]} actions={["publisher-eligibility", "record-agreement", "submit-production", "create-auction", "set-transferable", "withdraw-primary", "withdraw-resale"]}><DesignQueue title="Eligibility and launch queue" /></RoleWorkspace>; }

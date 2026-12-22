@@ -1,0 +1,25 @@
+2026-09-13T12:31:18.148Z POST /api/files/hash 200 Hash JSON content
+2026-09-13T12:31:18.371Z POST /api/files/upload 201 Upload file
+2026-09-13T12:31:18.655Z GET /api/files/concept-design-1-4c4b6a3be131 200 Get uploaded file metadata
+2026-09-13T12:31:18.722Z POST /api/verification/pre-screen 201 Pre-screen design
+2026-09-13T12:31:18.813Z POST /api/verification/reports 201 Record human verification
+2026-09-13T12:31:19.049Z GET /api/verification/reports/1 200 Get latest verification
+2026-09-13T12:31:19.122Z POST /api/production/records 201 Create production v1
+2026-09-13T12:31:19.194Z POST /api/production/review 200 Review production v1
+2026-09-13T12:31:19.204Z POST /api/production/records 201 Create production v2
+2026-09-13T12:31:19.439Z GET /api/production/1 200 Get production history
+2026-09-13T12:31:19.517Z POST /api/accounts/link 201 Link account
+2026-09-13T12:31:19.756Z GET /api/accounts/0x23618e81E3f5cdF7f54C3d65f7FBc0aBf5B21E8f 200 Get linked account
+2026-09-13T12:31:19.843Z POST /api/game/activate 201 Activate Buyer B from mint
+2026-09-13T12:31:19.925Z POST /api/game/revoke 201 Revoke Buyer B from transfer
+2026-09-13T12:31:19.935Z POST /api/game/activate 201 Activate Buyer C from transfer pending once
+2026-09-13T12:31:20.063Z POST /api/game/retry 200 Retry Buyer C delivery
+2026-09-13T12:31:20.332Z GET /api/game/status/0x23618e81E3f5cdF7f54C3d65f7FBc0aBf5B21E8f/1 200 Get Buyer B status
+2026-09-13T12:31:20.341Z GET /api/game/status/0xa0Ee7A142d267C1f36714E4a8F75612F20a79720/1 200 Get Buyer C status
+2026-09-13T12:31:20.348Z POST /api/files/hash 200 Extra deterministic hash check
+2026-09-13T12:31:20.356Z POST /api/game/activate 201 Extra mint redelivery idempotency
+2026-09-13T12:31:20.363Z POST /api/accounts/link 201 Extra account link idempotency
+2026-09-13T12:31:20.371Z POST /api/accounts/link 409 Extra account conflict
+2026-09-13T12:31:20.378Z POST /api/files/upload 400 Extra invalid file type
+2026-09-13T12:31:20.395Z POST /api/files/upload 400 Extra oversize file
+2026-09-13T12:31:20.406Z GET /api/files/unknown-file-id 404 Extra unknown file ID

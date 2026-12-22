@@ -4,6 +4,26 @@ A portfolio-grade prototype for a **publisher-authorised marketplace for communi
 
 The project explores a practical question: how can a marketplace make creative participation, publisher control, buyer rights, and revenue sharing verifiable without pretending that a token transfers ownership of the underlying game IP?
 
+**Live site:** https://thvh2006.github.io/moba-skin-marketplace/
+**Run the whole journey, no wallet:** https://thvh2006.github.io/moba-skin-marketplace/demo/
+
+A three-person university project. Phan Minh Hoang Nhat was technical lead (architecture, smart contracts, integration, interface); two teammates built the off-chain services and the test and evidence tooling.
+
+## Try it in your browser
+
+The `/demo` page executes the seven compiled contracts inside the page with [`@ethereumjs/evm`](https://github.com/ethereumjs/ethereumjs-monorepo). Fourteen steps take one skin from submission to resale. After most steps you can try to break a rule and read the contract's own refusal. Every balance, gate and owner on the page is read back from the contracts.
+
+What is simulated there: private files are represented by their hashes, and the two game-server steps (activate and revoke access) are plain state changes. MockVND is play money.
+
+| Where | Code |
+|---|---|
+| Contract runner | `lib/sim/engine.ts` |
+| The fourteen steps and rule tests | `lib/sim/journey.ts` |
+| Page | `components/product/MarketSimulator.tsx` |
+| Compiled contracts | `lib/sim/contracts.json`, copied from `hardhat compile` output |
+
+The seven contracts are also deployed on the Sepolia test network (`deployments/sepolia.json`). Uploads, private game accounts and the live indexer need the Node backend, which is not hosted.
+
 ## Product overview
 
 Independent creators submit original skin concepts while the game publisher retains all pre-existing character and game intellectual property. Concepts must pass human verification, publisher eligibility, community voting, commercial agreement, and technical approval before they can enter the market.
