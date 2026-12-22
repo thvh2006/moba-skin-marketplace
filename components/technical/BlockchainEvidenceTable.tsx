@@ -13,7 +13,7 @@ export function BlockchainEvidenceTable({ rows }: { rows: EvidenceRow[] }) {
             <td className="mono">{row.actor}</td>
             <td>{row.designId ?? "—"}</td><td>{row.tokenId ?? "—"}</td><td>{row.amount ?? "—"}</td>
             <td className="mono">{row.transactionHash}</td>
-            <td>{row.timestamp ? new Date(row.timestamp * 1000).toLocaleString() : "—"}</td>
+            <td>{row.timestamp ? `${new Date(row.timestamp * 1000).toISOString().slice(0, 16).replace("T", " ")} UTC` : "—"}</td>
           </tr>
         ))}</tbody>
       </table>
