@@ -31,7 +31,6 @@ Invite Kat and Văn as repository collaborators. Send each person:
 2. Their branch name.
 3. Baseline tag: `m0-interface-freeze`.
 4. `docs/masterplan/Masterplan_Final.docx`.
-5. Their personal handover DOCX under `docs/handover/`.
 6. `docs/interfaces.md`.
 7. Their specific API or evidence contract.
 8. The command below.

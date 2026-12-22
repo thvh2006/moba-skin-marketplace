@@ -3,7 +3,6 @@
 ## Nhật completes before release
 
 - [ ] Masterplan final is stored under `docs/masterplan/`.
-- [ ] Personal task files are stored under `docs/handover/`.
 - [ ] Folder ownership is documented.
 - [ ] Demo identifiers, prices, BPS and actor roles are frozen.
 - [ ] Shared TypeScript interfaces are complete.

@@ -14,9 +14,6 @@ const requiredFiles = [
   "types/evidence.ts",
   "docs/interfaces.md",
   "docs/masterplan/Masterplan_Final.docx",
-  "docs/handover/01_Nhat_Technical_Lead_50pct_Handover.docx",
-  "docs/handover/02_Kat_Offchain_Backend_25pct_Handover.docx",
-  "docs/handover/03_Van_Testing_Evidence_25pct_Handover.docx",
   "contracts/AssetRegistry.sol",
   "contracts/CommunityVoting.sol",
   "contracts/CompatibilityRegistry.sol",
@@ -65,4 +62,4 @@ if (forbiddenEnv.test(envExample)) {
 }
 
 console.log(`M0 foundation check passed: ${requiredFiles.length} required files present.`);
-console.log("Shared contracts, handover documents and scope baseline are present.");
+console.log("Shared contracts and scope baseline are present.");
